@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://github.com/AAAAyano206/nestd/actions/workflows/test.yml/badge.svg" alt="test">
+  <img src="https://img.shields.io/github/v/release/AAAAyano206/nestd" alt="release">
+</p>
+
 # nestd
 
 把几台机器上的目录，同步成一条可以回溯的时间线。没有云账号，没有中转服务器，两台机器在同一个局域网里就能对上暗号。
