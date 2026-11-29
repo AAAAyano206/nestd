@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nestd"
+version = "0.1.0"
+description = "个人云同步：内容寻址存储、块级去重、版本历史、局域网 TLS 同步"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ayano" }]
+keywords = ["sync", "backup", "dedupe", "content-addressed", "tls", "mdns"]
+classifiers = [
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Archiving :: Backup",
+  "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+mdns = ["zeroconf>=0.130"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+nestd = "nestd.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["nestd"]
+
+[project.urls]
+Homepage = "https://github.com/AAAAyano206/nestd"
+Repository = "https://github.com/AAAAyano206/nestd"
